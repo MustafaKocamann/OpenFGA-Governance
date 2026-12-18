@@ -24,17 +24,17 @@
   object: document:stmt-205
 
 # Who uploaded (owns) which document
-- user: user:rahul
+- user: user:mustafa
   relation: owner
   object: document:stmt-101
-- user: user:rahul
+- user: user:mustafa
   relation: owner
   object: document:email-101
-- user: user:amit
+- user: user:veli
   relation: owner
   object: document:stmt-205
 
-# Amit manages the AI-Team (a fact that lives in OpenFGA, not in Keycloak)
-- user: user:amit
+# Veli manages the AI-Team (a fact that lives in OpenFGA, not in Keycloak)
+- user: user:veli
   relation: manager
   object: group:ai-team

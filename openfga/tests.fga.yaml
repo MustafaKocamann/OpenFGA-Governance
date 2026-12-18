@@ -9,43 +9,43 @@ tuple_files:
 
 # Memberships that Keycloak provides at login (the app syncs them)
 tuples:
-  - { user: user:rahul, relation: member, object: group:ai-team }
-  - { user: user:amit, relation: member, object: group:managers }
-  - { user: user:neha, relation: member, object: group:ai-reviewers }
-  - { user: user:sudhanshu, relation: member, object: group:administrators }
+  - { user: user:mustafa, relation: member, object: group:ai-team }
+  - { user: user:veli, relation: member, object: group:managers }
+  - { user: user:fatma, relation: member, object: group:ai-reviewers }
+  - { user: user:ali, relation: member, object: group:administrators }
 
 tests:
   - name: F1 need-to-know - each team sees only its own cases
     check:
-      - user: user:rahul
+      - user: user:mustafa
         object: document:kyc-101
         assertions: { can_view: true, can_delete: false }
-      - user: user:rahul
+      - user: user:mustafa
         object: document:kyc-205
         assertions: { can_view: false }
-      - user: user:amit
+      - user: user:veli
         object: document:kyc-205
         assertions: { can_view: true }
-      - user: user:neha
+      - user: user:fatma
         object: case:FC-1042
         assertions: { can_view: false }
     list_objects:
-      - user: user:rahul
+      - user: user:mustafa
         type: case
         assertions: { can_view: [case:FC-1042] }
 
   - name: F2 maker-checker, and admins without customer data
     check:
-      - user: user:rahul
+      - user: user:mustafa
         object: report:sar-1042
         assertions: { can_view: true, can_approve: false }
-      - user: user:neha
+      - user: user:fatma
         object: report:sar-1042
         assertions: { can_approve: true }
-      - user: user:sudhanshu
+      - user: user:ali
         object: dashboard:admin
         assertions: { can_view: true }
-      - user: user:sudhanshu
+      - user: user:ali
         object: document:kyc-101
         assertions: { can_view: false }
 
@@ -71,10 +71,10 @@ tests:
 
   - name: F4 the person behind the Copilot must be allowed too
     check:
-      - user: user:neha
+      - user: user:fatma
         object: document:kyc-101
         assertions: { can_view: false }
-      - user: user:rahul
+      - user: user:mustafa
         object: tool:payment
         context: { amount: 500 }
         assertions: { can_execute: false }
@@ -84,7 +84,7 @@ tests:
       - object: document:kyc-101
         user_filter: [{ type: user }]
         assertions:
-          can_view: { users: [user:amit, user:rahul] }
+          can_view: { users: [user:veli, user:mustafa] }
       - object: document:kyc-101
         user_filter: [{ type: agent }]
         assertions:

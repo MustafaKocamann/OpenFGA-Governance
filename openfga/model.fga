@@ -2,7 +2,7 @@ model
   schema 1.1
 
 # ---------- who: identities verified elsewhere ----------
-type user     # a person, signed in through Keycloak     -> user:rahul
+type user     # a person, signed in through Keycloak     -> user:mustafa
 type agent    # an AI agent, identified by SPIFFE/SPIRE  -> agent:orchestrator
 
 # ---------- the organisation ----------

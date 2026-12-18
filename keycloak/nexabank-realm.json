@@ -47,25 +47,25 @@
   ],
   "users": [
     {
-      "username": "rahul", "firstName": "Rahul", "lastName": "Verma", "email": "rahul@nexabank.demo",
+      "username": "mustafa", "firstName": "Mustafa", "lastName": "Kocaman", "email": "mustafa@nexabank.demo",
       "enabled": true, "emailVerified": true,
       "credentials": [{ "type": "password", "value": "password", "temporary": false }],
       "groups": ["/Employees", "/AI-Team"]
     },
     {
-      "username": "amit", "firstName": "Amit", "lastName": "Shah", "email": "amit@nexabank.demo",
+      "username": "veli", "firstName": "Veli", "lastName": "Kamil", "email": "veli@nexabank.demo",
       "enabled": true, "emailVerified": true,
       "credentials": [{ "type": "password", "value": "password", "temporary": false }],
       "groups": ["/Employees", "/Managers"]
     },
     {
-      "username": "neha", "firstName": "Neha", "lastName": "Iyer", "email": "neha@nexabank.demo",
+      "username": "fatma", "firstName": "Fatma", "lastName": "Naber", "email": "fatma@nexabank.demo",
       "enabled": true, "emailVerified": true,
       "credentials": [{ "type": "password", "value": "password", "temporary": false }],
       "groups": ["/Employees", "/AI-Reviewers"]
     },
     {
-      "username": "sudhanshu", "firstName": "Sudhanshu", "lastName": "Gusain", "email": "sudhanshu@nexabank.demo",
+      "username": "ali", "firstName": "Ali", "lastName": "Riza", "email": "ali@nexabank.demo",
       "enabled": true, "emailVerified": true,
       "credentials": [{ "type": "password", "value": "password", "temporary": false }],
       "groups": ["/Employees", "/Administrators"]
