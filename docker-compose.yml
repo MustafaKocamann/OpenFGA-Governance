@@ -120,10 +120,11 @@ services:
   openfga:
     image: openfga/openfga:v1.21.0
     profiles: [openfga]
-    command: run --http-addr 0.0.0.0:8090
+    command: run --http-addr 0.0.0.0:8090 --playground-enabled --playground-addr 0.0.0.0:3000
     environment: *openfga-db
     ports:
-      - "8090:8090"   # OpenFGA HTTP API (also used by the Playground at play.fga.dev)
+      - "8090:8090"   # OpenFGA HTTP API
+      - "127.0.0.1:3000:3000"   # Local-only OpenFGA Playground
     depends_on:
       openfga-migrate: { condition: service_completed_successfully }
     restart: unless-stopped
